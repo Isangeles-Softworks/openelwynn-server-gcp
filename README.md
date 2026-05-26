@@ -42,12 +42,13 @@ make delete PROJECT_ID=your-project-id
 
 Override any default via `make` variables:
 
-| Variable    | Default                        | Description                     |
-|-------------|--------------------------------|---------------------------------|
-| `PROJECT_ID`| *(required)*                   | GCP project ID                  |
-| `REGION`    | `us-central1`                  | Cloud Run region                |
-| `SERVICE`   | `openelwynn-server`            | Cloud Run service name          |
-| `IMAGE`     | `isangeles/openelwynn-server:latest` | Docker Hub image to deploy |
+| Variable     | Default                              | Description                                                 |
+|--------------|--------------------------------------|-------------------------------------------------------------|
+| `PROJECT_ID` | *(required)*                         | GCP project ID                                              |
+| `REGION`     | `us-central1`                        | Cloud Run region                                            |
+| `SERVICE`    | `openelwynn-server`                  | Cloud Run service name                                      |
+| `IMAGE`      | `isangeles/openelwynn-server:latest` | Docker Hub image to deploy                                  |
+| `IGNITE`     | `0`                                  | Set to `1` to enable the Ignite option for the docker image |
 
 Example:
 ```

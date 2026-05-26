@@ -2,6 +2,7 @@ PROJECT_ID ?= $(error Set PROJECT_ID, e.g. make deploy PROJECT_ID=my-project)
 REGION     ?= europe-central1
 SERVICE    ?= openelwynn-server
 IMAGE      ?= isangeles/openelwynn-server:latest
+IGNITE     ?= 0
 
 .PHONY: setup deploy logs url delete
 
@@ -22,7 +23,8 @@ deploy:
 		--timeout=3600 \
 		--min-instances=1 \
 		--memory=512Mi \
-		--cpu=1
+		--cpu=1 \
+		--set-env-vars IGNITE=$(IGNITE)
 
 # Stream live logs from the running service
 logs:
